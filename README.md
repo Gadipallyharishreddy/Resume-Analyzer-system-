@@ -1,2 +1,8 @@
-# Resume-Analyzer-system-
-AI-Powered Resume Analyzer uses NLP and machine learning to automatically extract, evaluate, and score key details from resumes. It identifies skills, experience, and education, highlights gaps, and provides insights to help recruiters shortlist candidates faster and more accurately.
+# pytest cache directory #
+
+This directory contains data from the pytest's cache plugin,
+which provides the `--lf` and `--ff` options, as well as the `cache` fixture.
+
+**Do not** commit this to version control.
+
+See [the docs](https://docs.pytest.org/en/stable/how-to/cache.html) for more information.
